@@ -1,0 +1,31 @@
+{
+  "name": "receiptops",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3000",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "verify:ui": "node scripts/verify-ui.cjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "latest",
+    "@fontsource/fraunces": "latest",
+    "@fontsource/ibm-plex-mono": "latest",
+    "chatgpt": "latest",
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "playwright-core": "^1.60.0",
+    "playwright-core": "latest",
+    "postcss": "latest",
+    "tailwindcss": "3.4.17",
+    "typescript": "latest"
+  }
+}
